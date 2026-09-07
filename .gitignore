@@ -1,0 +1,14 @@
+data/
+models_saved/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+venv/
+env/
+.env
+
+.vscode/
+.ipynb_checkpoints/
