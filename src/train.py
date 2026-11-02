@@ -13,6 +13,7 @@ def train_model():
     # ==========================================
     X_FILE = Path('data/03_processed/X_tensor.npy')
     Y_FILE = Path('data/03_processed/y_labels.npy')
+    GROUPS_FILE = Path('data/03_processed/groups.npy')
     MODEL_SAVE_PATH = Path('models_saved/eegnet_best.pth')
     MODEL_SAVE_PATH.parent.mkdir(parents=True, exist_ok=True)
     
@@ -27,9 +28,14 @@ def train_model():
     # ==========================================
     # 2. KHỞI TẠO DỮ LIỆU & MÔ HÌNH
     # ==========================================
-    train_loader, test_loader = get_dataloaders(X_FILE, Y_FILE, batch_size=BATCH_SIZE)
+    train_loader, test_loader = get_dataloaders(X_FILE, Y_FILE, GROUPS_FILE, batch_size=BATCH_SIZE)
     
-    model = EEGNet(n_classes=2, channels=19, samples=1250).to(device)
+    # Lấy kích thước samples thực tế từ batch đầu tiên để tránh lỗi RuntimeError do sai shape
+    for batch_X, _ in train_loader:
+        n_samples = batch_X.shape[-1]
+        break
+        
+    model = EEGNet(n_classes=2, channels=19, samples=n_samples).to(device)
     
     # ==========================================
     # 3. HÀM MẤT MÁT VÀ TỐI ƯU HÓA (Math Engines)

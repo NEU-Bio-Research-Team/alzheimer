@@ -13,16 +13,21 @@ def evaluate_model():
     # 1. CẤU HÌNH VÀ TẢI DỮ LIỆU
     X_FILE = Path('data/03_processed/X_tensor.npy')
     Y_FILE = Path('data/03_processed/y_labels.npy')
+    GROUPS_FILE = Path('data/03_processed/groups.npy')
     MODEL_PATH = Path('models_saved/eegnet_best.pth')
     
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     print(f"Đang đánh giá mô hình trên: {device}...")
     
-    # Chỉ cần lấy test_loader để thi (không cần train_loader)
-    _, test_loader = get_dataloaders(X_FILE, Y_FILE, batch_size=32)
+    _, test_loader = get_dataloaders(X_FILE, Y_FILE, GROUPS_FILE, batch_size=32)
     
+    # Lấy kích thước samples thực tế từ batch đầu tiên để tránh lỗi RuntimeError
+    for batch_X, _ in test_loader:
+        n_samples = batch_X.shape[-1]
+        break
+        
     # 2. KHỞI TẠO MÔ HÌNH VÀ NẠP TRỌNG SỐ (LOAD WEIGHTS)
-    model = EEGNet(n_classes=2, channels=19, samples=1250)
+    model = EEGNet(n_classes=2, channels=19, samples=n_samples)
     
     # Nạp "bộ não" đã học xong vào mô hình
     model.load_state_dict(torch.load(MODEL_PATH, map_location=device))

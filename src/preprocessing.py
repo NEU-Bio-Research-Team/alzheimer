@@ -9,8 +9,8 @@ from pathlib import Path
 RAW_DIR = Path('data/01_raw/ds004504/')
 PROCESSED_DIR = Path('data/03_processed/')
 PROCESSED_DIR.mkdir(parents=True, exist_ok=True) 
-# Lấy nhãn từ ds004505: Healthy Control (HC), Alzheimer (AD), Frontotemporal Dementia (FTD)
-LABEL_MAP = {'C': 0, 'A': 1, 'F': 2}
+# Phân loại nhị phân: Alzheimer (AD) và Frontotemporal Dementia (FTD)
+LABEL_MAP = {'A': 0, 'F': 1}
 
 # Tham số toán học
 L_FREQ, H_FREQ = 1.0, 45.0
@@ -34,18 +34,24 @@ def process_single_subject(eeg_file_path, label):
     raw.set_montage('standard_1020', match_case=False, on_missing='ignore')
 
     # 2. PHÂN TÍCH TẦN SỐ (Fourier Analysis)
-    # Lọc Bandpass để vứt bỏ nhiễu trôi dạt và nhiễu điện lưới
+    # Lọc Bandpass (1-40Hz) và Notch (50Hz) để vứt bỏ nhiễu trôi dạt và nhiễu điện lưới
     raw.filter(l_freq=L_FREQ, h_freq=H_FREQ, fir_design='firwin', verbose=False)
+    raw.notch_filter(freqs=50.0, fir_design='firwin', verbose=False)
     
     # 3. ĐẠI SỐ TUYẾN TÍNH: TÁCH NHIỄU ICA (Linear Algebra: ICA)
-    # Tìm ma trận biến đổi để ép nhiễu chớp mắt vuông góc (trực giao) với sóng não
     ica = ICA(n_components=15, method='fastica', random_state=42, max_iter='auto')
     ica.fit(raw, verbose=False)
     
-    # Tự động phát hiện component nhiễu (Dựa trên kênh Fp1, Fp2 ở thùy trán)
-    # Nếu không có kênh EOG, MNE dùng thuật toán mô phỏng (surrogate)
+    # Tự động loại bỏ các thành phần có Kurtosis > 3.5 (thường là nhiễu chớp mắt hoặc cơ)
+    sources = ica.get_sources(raw).get_data()
+    from scipy.stats import kurtosis
+    kurt = kurtosis(sources, axis=1)
+    kurtosis_bads = list(np.where(kurt > 3.5)[0])
+    
     eog_indices, _ = ica.find_bads_eog(raw, ch_name=['Fp1', 'Fp2'], verbose=False)
-    ica.exclude = eog_indices
+    # Kết hợp các bad components
+    ica.exclude = list(set(eog_indices + kurtosis_bads))
+    
     raw_cleaned = raw.copy()
     ica.apply(raw_cleaned, verbose=False)
 
@@ -77,7 +83,7 @@ def main():
         
     df_participants = pd.read_csv(participants_file, sep='\t')
     
-    all_X, all_y = [], []
+    all_X, all_y, all_groups = [], [], []
     
     # Duyệt qua từng bệnh nhân trong dataset
     for index, row in df_participants.iterrows():
@@ -101,29 +107,25 @@ def main():
         # Đưa vào cỗ máy xử lý
         X, y = process_single_subject(eeg_file, label)
         
+        # Lưu lại metadata bệnh nhân tương ứng với mỗi epoch
+        groups = np.full(y.shape[0], subject_id)
+        
         all_X.append(X)
         all_y.append(y)
+        all_groups.append(groups)
 
     # Gộp toàn bộ dữ liệu của tất cả bệnh nhân
     X_final = np.concatenate(all_X, axis=0)
     y_final = np.concatenate(all_y, axis=0)
-    
-    # 6. CHUẨN HÓA Z-SCORE (Z-score Normalization)
-    print(f"\nTiến hành chuẩn hóa Tensor kích thước: {X_final.shape}")
-    n_epochs, n_channels, n_times = X_final.shape
-    scaler = StandardScaler()
-    
-    # Chuẩn hóa độc lập cho TỪNG KÊNH
-    X_reshaped = X_final.transpose(0, 2, 1).reshape(-1, n_channels)
-    X_scaled = scaler.fit_transform(X_reshaped)
-    X_final_scaled = X_scaled.reshape(n_epochs, n_times, n_channels).transpose(0, 2, 1)
+    groups_final = np.concatenate(all_groups, axis=0)
     
     # LƯU KẾT QUẢ VÀO 03_processed
-    np.save(PROCESSED_DIR / 'X_tensor.npy', X_final_scaled)
+    np.save(PROCESSED_DIR / 'X_tensor.npy', X_final)
     np.save(PROCESSED_DIR / 'y_labels.npy', y_final)
+    np.save(PROCESSED_DIR / 'groups.npy', groups_final)
     
     print(f"✅ Hoàn thành! Dữ liệu đã lưu tại {PROCESSED_DIR}")
-    print(f"Tensor X: {X_final_scaled.shape} | Nhãn y: {y_final.shape}")
+    print(f"Tensor X: {X_final.shape} | Nhãn y: {y_final.shape} | Groups: {groups_final.shape}")
 
 if __name__ == '__main__':
     main()

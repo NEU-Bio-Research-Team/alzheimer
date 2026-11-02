@@ -1,0 +1,40 @@
+# ==========================================
+# CẤU HÌNH ĐƯỜNG DẪN (Directory Paths)
+# ==========================================
+paths:
+  raw_dir: "data/01_raw/ds004504"
+  interim_dir: "data/02_interim"
+  processed_dir: "data/03_processed"
+  model_dir: "models_saved"
+  log_dir: "reports/logs"
+  figure_dir: "reports/figures"
+  participants_tsv: "data/01_raw/ds004504/participants.tsv"
+
+# ==========================================
+# TIỀN XỬ LÝ TÍN HIỆU (Preprocessing)
+# ==========================================
+preprocessing:
+  montage: "standard_1020"    # Hệ tọa độ không gian 3D cho Laplacian
+  l_freq: 1.0                 # High-pass filter (Hz) - Khử trôi dạt 
+  h_freq: 45.0                # Low-pass filter (Hz) - Khử nhiễu điện lưới
+  notch_freq: 50.0            # Tần số điện lưới cần cắt (50Hz hoặc 60Hz)
+  ica_components: 15          # Số lượng thành phần độc lập để khử chớp mắt
+  epoch_duration: 5.0         # Độ dài mỗi cửa sổ cắt tín hiệu (giây)
+
+# ==========================================
+# DỮ LIỆU & BATCHING (Dataset & DataLoader)
+# ==========================================
+data:
+  train_split: 0.8            # Tỷ lệ chia tập Huấn luyện (80%) và Kiểm thử (20%)
+  batch_size: 32              # Số lượng mẫu đẩy vào GPU trong 1 bước
+  num_workers: 4              # Số luồng CPU dùng để tải dữ liệu song song
+
+# ==========================================
+# HUẤN LUYỆN DEEP LEARNING (Training)
+# ==========================================
+training:
+  learning_rate: 0.0002       # Hạ tốc độ học xuống để tránh nhảy cóc qua nghiệm tối ưu
+  epochs: 100                 # Tổng số vòng lặp huấn luyện tối đa
+  patience: 20                # Tăng độ nhẫn nại (patience) để mô hình có thời gian hội tụ chậm
+  random_seed: 42             # Cố định hạt giống ngẫu nhiên để tái lập kết quả
+  dropout_rate: 0.7           # Tăng tỷ lệ Dropout lên 0.7 để chống học vẹt cực mạnh
