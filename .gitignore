@@ -12,3 +12,8 @@ env/
 
 .vscode/
 .ipynb_checkpoints/
+
+.DS_Store
+figures/
+reports/
+results/
