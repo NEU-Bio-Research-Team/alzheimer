@@ -1,0 +1,74 @@
+preprocessing:
+  sampling_rate_hz: 250
+  filter_hz: [1.0, 40.0]
+  bands_hz:
+    delta: [1.0, 4.0]
+    theta: [4.0, 8.0]
+    alpha: [8.0, 13.0]
+    beta: [13.0, 30.0]
+  epoch_duration_seconds: 5.0
+  settling_seconds: 3.0
+  multitaper_time_bandwidth: 2.0
+  multitaper_count: 3
+  minimum_epochs_per_reliability_half: 8
+  relative_power_total_band_hz: [1.0, 40.0]
+  alpha_peak_search_hz: [7.0, 13.0]
+  alpha_peak_min_prominence_ratio: 1.5
+  channel_mapping:
+    canonical:
+      - Fp1
+      - Fp2
+      - F3
+      - F4
+      - C3
+      - C4
+      - P3
+      - P4
+      - O1
+      - O2
+      - F7
+      - F8
+      - T3
+      - T4
+      - T5
+      - T6
+      - Fz
+      - Pz
+    ds004504:
+      T3: T3
+      T4: T4
+      T5: T5
+      T6: T6
+    ds007526:
+      T3: T7
+      T4: T8
+      T5: P7
+      T6: P8
+  regions:
+    frontal: [Fp1, Fp2, F3, F4, F7, F8, Fz]
+    central: [C3, C4]
+    temporal: [T3, T4, T5, T6]
+    parietal: [P3, P4, Pz]
+    occipital: [O1, O2]
+
+connectivity_gate:
+  minimum_median_split_half_spearman: 0.3
+  minimum_fraction_positive_reliability: 0.7
+  maximum_missing_feature_fraction: 0.0
+
+evaluation:
+  c_values: [0.1, 1.0, 10.0]
+  outer_splits: 3
+  outer_repeats: 3
+  inner_splits: 3
+  split_seed: 42
+  positive_label: 1
+  threshold_metric: balanced_accuracy
+  paired_bootstrap_iterations: 5000
+  paired_bootstrap_seed: 42
+  b3_gate:
+    minimum_inner_folds_improved: 2
+    minimum_mean_inner_balanced_accuracy_gain: 0.0
+    maximum_disease_recall_loss: 0.05
+    require_both_tasks: true
+  b3_spd_representation: logeuclidean
