@@ -1,0 +1,233 @@
+participant_id,group,dataset,label,partition,split_seed,manifest_source
+sub-001,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-002,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-003,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-004,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-005,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-006,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-007,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-008,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-009,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-010,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-011,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-012,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-013,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-014,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-015,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-016,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-017,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-018,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-019,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-020,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-021,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-022,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-023,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-024,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-025,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-026,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-027,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-028,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-029,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-030,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-031,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-032,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-033,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-034,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-035,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-036,A,ds004504,0,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-037,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-038,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-039,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-040,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-041,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-042,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-043,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-044,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-045,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-046,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-047,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-048,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-049,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-050,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-051,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-052,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-053,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-054,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-055,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-056,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-057,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-058,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-059,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-060,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-061,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-062,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-063,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-064,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-065,C,ds004504,2,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-066,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-067,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-068,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-069,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-070,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-071,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-072,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-073,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-074,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-075,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-076,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-077,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-078,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-079,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-080,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-081,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-082,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-083,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-084,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-085,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-086,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-087,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-088,F,ds004504,1,development_cv,42,no prior ds004504 subject manifest in checkout; all subjects used in nested CV
+sub-001,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-002,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-003,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-004,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-005,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-006,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-007,HC,ds007526,0,test,42,results/05_parkinson_subject_split.csv
+sub-008,HC,ds007526,0,test,42,results/05_parkinson_subject_split.csv
+sub-009,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-010,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-011,HC,ds007526,0,test,42,results/05_parkinson_subject_split.csv
+sub-012,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-013,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-014,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-015,HC,ds007526,0,test,42,results/05_parkinson_subject_split.csv
+sub-016,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-017,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-018,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-019,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-020,HC,ds007526,0,test,42,results/05_parkinson_subject_split.csv
+sub-021,HC,ds007526,0,test,42,results/05_parkinson_subject_split.csv
+sub-022,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-023,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-024,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-025,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-026,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-027,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-028,HC,ds007526,0,development,42,results/05_parkinson_subject_split.csv
+sub-029,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-030,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-031,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-032,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-033,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-034,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-035,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-036,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-037,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-038,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-039,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-040,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-041,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-042,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-043,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-044,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-045,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-046,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-047,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-048,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-049,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-050,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-051,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-052,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-053,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-054,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-055,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-056,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-057,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-058,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-059,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-060,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-061,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-062,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-063,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-064,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-065,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-066,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-067,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-068,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-069,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-070,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-071,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-072,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-073,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-074,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-075,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-076,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-077,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-078,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-079,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-080,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-081,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-082,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-083,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-084,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-085,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-086,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-087,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-088,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-089,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-090,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-091,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-092,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-093,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-094,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-095,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-096,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-097,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-098,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-099,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-100,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-101,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-102,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-103,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-104,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-105,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-106,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-107,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-108,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-109,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-110,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-111,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-112,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-113,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-114,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-115,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-116,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-117,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-118,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-119,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-120,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-121,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-122,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-123,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-124,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-125,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-126,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-127,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-128,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-129,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-130,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-131,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-132,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-133,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-134,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-135,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-136,PD,ds007526,1,test,42,results/05_parkinson_subject_split.csv
+sub-137,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-138,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-139,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-140,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-141,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-142,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-143,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
+sub-144,PD,ds007526,1,development,42,results/05_parkinson_subject_split.csv
