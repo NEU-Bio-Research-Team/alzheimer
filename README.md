@@ -73,5 +73,37 @@ python scripts/run_e2_epoch_aggregation.py --reuse-cache
 
 The frozen preprocessing and evaluation settings are in
 [`config/e2_epoch_aggregation.yaml`](config/e2_epoch_aggregation.yaml).
+
+## Reproducing the subject manifests and caches
+
+`data/` and `results/` are not tracked, except for the two subject split
+manifests. The Phase 5, E2, and compact-CNN runs need the raw EEG plus the
+feature, epoch-covariance, and EEG-window archives. All of them are pinned in
+[`manifests/cache_lock.json`](manifests/cache_lock.json): 990 raw files
+(5.1 GB of ds004504 v1.0.9 `eyesclosed` and ds007526 v1.0.2 `rest` recordings)
+and 20 derived artifacts (about 3.3 GB).
+
+```bash
+python scripts/reproduce_caches.py fetch    # download raw files from OpenNeuro, hash-checked
+python scripts/reproduce_caches.py build    # rebuild missing/mismatching caches; --force for all
+python scripts/reproduce_caches.py verify   # --raw also re-hashes every raw file
+```
+
+The experiments can then run with `--reuse-cache` or `--reuse-features`. If
+the caches are obtained by other means, `fetch --metadata-only` downloads only
+the participant and dataset description files the runners still read.
+
+`fetch` uses OpenNeuro's public S3 bucket, which serves the latest snapshot.
+If a file no longer matches the lock, get the locked tag with DataLad instead,
+e.g. `datalad install -s https://github.com/OpenNeuroDatasets/ds004504.git
+data/01_raw/ds004504`, `git -C data/01_raw/ds004504 checkout 1.0.9`, and
+`datalad get` on the subject folders.
+
+Archives are locked per array. `[ ok ]` means bit-identical, and `[~ok ]` means
+equal within 1e-6 relative tolerance (block sums), which is the expected
+outcome on a different NumPy/SciPy/BLAS build. The caches were built with the
+package versions recorded under `environment` in the lock, which are newer than
+the pins in `requirements.txt`. After an intentional preprocessing change,
+rebuild with `build --force` and run `python scripts/reproduce_caches.py lock`.
 Results and the scientific decision are documented in
 [`reports/E2_epoch_aggregation.md`](reports/E2_epoch_aggregation.md).
