@@ -1,109 +1,123 @@
-# alzheimer
-This project focuses on developing a robust EEG preprocessing pipeline for DL-based classification of AD and FTD using the ds004505 dataset. The primary objective is to construct a preprocessing framework that preserves neural information while minimizing physiological artifacts, recording noise, and potential data leakage.
+# AD / FTD / HC EEG Research
 
-## Parkinson external-task pilot
+Reproducible subject-level EEG classification on two OpenNeuro cohorts.
 
-The ds007526 resting-state pilot is configured in
-[`config/phase5_parkinson.yaml`](config/phase5_parkinson.yaml). It uses
-subject-level splits and fold-local feature references/scaling. The dataset
-audit and preprocessing decisions are documented in
-[`reports/05_parkinson_dataset_audit.md`](reports/05_parkinson_dataset_audit.md).
+- `ds004504` contains 36 participants with AD, 23 with FTD and 29 healthy
+  controls. Labels are `AD=0`, `FTD=1` and `HC=2`.
+- `ds004584` provides the locked Parkinson case–control cohort of 116
+  participants used in the feature-extraction analyses.
 
-Run the balanced preprocessing check before the benchmark:
+## Current status
 
-```bash
-python scripts/run_phase5_parkinson.py --smoke
-python scripts/run_phase5_parkinson.py --prepare-only
-python scripts/run_phase5_parkinson.py --reuse-features
-```
+### P1.1 — Audit & Reproducibility: complete
 
-The benchmark performs nested development CV, then evaluates the fixed holdout
-once. Use `--reuse-features` after `--prepare-only` to avoid preprocessing the
-raw recordings a second time. SVM probabilities use fold-local
-`CalibratedClassifierCV` calibration. If training and holdout outputs exist but
-figure generation needs to be repeated, `--finalize-only` regenerates the
-confusion figure and run metadata without retraining.
+- Audited all 88 subjects, labels, participant metadata, and raw EEG sidecars.
+- Verified the complete raw dataset against its locked SHA-256 manifest: 267/267 files passed.
+- Documented acquisition/preprocessing provenance and limitations.
+- Restored the historical split and exactly reproduced:
+  - spectral baseline: BA `0.4793944738`;
+  - spectral + connectivity baseline: BA `0.4145796590`.
+- Confirmed that the historical `0.415` result was not an SPD fusion result; the optional SPD branch was gated off.
+- Materialized fixed repeated subject-disjoint outer splits and inner CV.
+- Exported subject-level predictions, fold metrics, confusion matrices, and per-class recall.
+- Rebuilt spectral and connectivity caches from raw EEG and matched the archived caches numerically.
 
-The generated benchmark report is
-[`reports/05_parkinson_benchmark.md`](reports/05_parkinson_benchmark.md).
-Raw OpenNeuro data are stored under the ignored `data/` directory and are not
-included in Git.
-
-## Parkinson threshold and calibration analysis
-
-Phase 6 evaluates inner-fold threshold selection and calibration using only the
-development subjects; it does not load or tune against the previously exposed
-holdout:
+Run:
 
 ```bash
-python scripts/run_phase6_threshold_calibration.py
+python scripts/run_phase1_p1_1.py --config config/phase1_p1_1.yaml
 ```
 
-See [`reports/06_threshold_calibration_analysis.md`](reports/06_threshold_calibration_analysis.md)
-and the generated `results/06_*` and `figures/06_*` artifacts.
+### P1.2 — Spectral Improvement: complete
 
-## E0.6 decision-head ablation
+- Added regional delta/theta/alpha/beta power for frontal, temporal, central,
+  parietal, and occipital regions.
+- Added regional theta/alpha ratio, frontal/posterior contrasts, and peak-alpha-frequency features.
+- Compared absolute, relative, and log-relative power with Logistic Regression,
+  Linear SVM, and RBF-SVM under the fixed nested CV protocol.
+- Best observed configuration was relative E1 + RBF-SVM:
+  BA `0.4989`, macro-F1 `0.4848`, FTD recall `0.2917`.
+- The paired E1 improvement was not stable; it reduced FTD recall, so E1 is not locked as the proposed branch.
 
-The unified classifier comparison uses frozen subject-level PSD, AIRM, and
-Log-Euclidean features on ds004504 and ds007526:
+Run:
 
 ```bash
-python scripts/run_e0_6_decision_head.py
+python scripts/run_phase1_p1_2.py --config config/phase1_p1_2.yaml
 ```
 
-See [`reports/E0_6_decision_head_ablation.md`](reports/E0_6_decision_head_ablation.md)
-and the generated `results/E0_6_*` and
-[`figures/E0_6_classification_comparison.png`](figures/E0_6_classification_comparison.png).
+### P1.3 — Graph Connectivity: complete; branch dropped
 
-## E2 epoch-aggregation ablation
+- Implemented band-wise debiased squared-wPLI regional graphs with explicit handling
+  of invalid and negative finite-sample estimates.
+- Added weighted global efficiency, weighted clustering, and regional node strength.
+- Split-half graph-feature reliability passed: median Spearman `0.6812`,
+  `96.59%` of subject correlations positive.
+- Under identical subject splits:
+  - Spectral-only BA: `0.4871`;
+  - Graph-only BA: `0.4043`;
+  - Spectral+Graph BA: `0.4184`.
+- Fusion decreased BA by `0.0687` versus Spectral-only; the graph branch is therefore dropped.
 
-The E2 pipeline preprocesses both tasks with a shared 250 Hz sampling rate,
-1-40 Hz broadband filter, four common frequency bands, non-overlapping
-five-second epochs, Ledoit-Wolf per-epoch covariances, and an explicitly
-harmonized 18-channel montage. It compares early covariance pooling,
-epoch-wise geometric feature means, mean-plus-standard-deviation features,
-and subject-balanced epoch-level prediction. Geometry references, scaling,
-calibration, and binary thresholds are fitted inside nested subject-level CV.
-The existing Parkinson holdout is excluded.
+Run:
 
 ```bash
-python scripts/run_e2_epoch_aggregation.py --prepare-only
-python scripts/run_e2_epoch_aggregation.py --reuse-cache
+python scripts/run_phase1_p1_3.py --config config/phase1_p1_3.yaml
 ```
 
-The frozen preprocessing and evaluation settings are in
-[`config/e2_epoch_aggregation.yaml`](config/e2_epoch_aggregation.yaml).
+### P1.4 — Riemannian & Hierarchical: complete
 
-## Reproducing the subject manifests and caches
+- Compared 760D full covariance with 212D regional Ledoit–Wolf covariance in
+  train-only affine-invariant tangent spaces.
+- Compared Tangent-SVM with FgMDM on the same full and regional covariance blocks.
+- Evaluated a soft hierarchy (`HC vs Disease` then `AD vs FTD`) and exported
+  subject-level AD/FTD/HC probabilities and error-propagation diagnostics.
+- Full Tangent-SVM was the strongest single branch: BA `0.5455`, macro-F1 `0.5004`.
+- Full FgMDM reduced BA to `0.5238` but improved FTD recall from `0.1012` to `0.3651`.
+- Inner-CV-selected late fusion reached BA `0.5414`, macro-F1 `0.5033`, and FTD recall `0.2163`.
+- Regional covariance and the hierarchical classifier did not improve BA; they are not retained.
 
-`data/` and `results/` are not tracked, except for the two subject split
-manifests. The Phase 5, E2, and compact-CNN runs need the raw EEG plus the
-feature, epoch-covariance, and EEG-window archives. All of them are pinned in
-[`manifests/cache_lock.json`](manifests/cache_lock.json): 990 raw files
-(5.1 GB of ds004504 v1.0.9 `eyesclosed` and ds007526 v1.0.2 `rest` recordings)
-and 20 derived artifacts (about 3.3 GB).
+Run in the `phase1` tmux session:
 
 ```bash
-python scripts/reproduce_caches.py fetch    # download raw files from OpenNeuro, hash-checked
-python scripts/reproduce_caches.py build    # rebuild missing/mismatching caches; --force for all
-python scripts/reproduce_caches.py verify   # --raw also re-hashes every raw file
+tmux attach -t phase1
+PYTHONPATH=. python scripts/run_phase1_p1_4.py --reuse-covariances
 ```
 
-The experiments can then run with `--reuse-cache` or `--reuse-features`. If
-the caches are obtained by other means, `fetch --metadata-only` downloads only
-the participant and dataset description files the runners still read.
+### Feature extraction and related-method benchmarks
 
-`fetch` uses OpenNeuro's public S3 bucket, which serves the latest snapshot.
-If a file no longer matches the lock, get the locked tag with DataLad instead,
-e.g. `datalad install -s https://github.com/OpenNeuroDatasets/ds004504.git
-data/01_raw/ds004504`, `git -C data/01_raw/ds004504 checkout 1.0.9`, and
-`datalad get` on the subject folders.
+| Phase | Scope | Report | Results |
+|---|---|---|---|
+| FE-P0 | Baseline representations, estimators, quantity and reproduction audit | [Report](reports/fe_p0/tong_hop.md) | [Manifest](results/fe_p0/manifest.json) |
+| FE-P1 | Regularization grid, spectral sensitivity and LOSO diagnostics | [Report](reports/fe_p1/tong_hop.md) | [Manifest](results/fe_p1/manifest.json) |
+| FE-P2 | Inner selection metric and preprocessing harmonization | [Report](reports/fe_p2/tong_hop.md) | [Manifest](results/fe_p2/manifest.json) |
+| P2.5 | Common-split AD/FTD benchmark | [Report](reports/p2_5/tong_hop.md) | [Manifest](results/p2_5/manifest.json) |
+| FE-P3 | Nested shrinkage, three-class nested FE and reference-coordinate diagnostics | [Report](reports/fe_p3/tong_hop.md) | [Manifest](results/fe_p3/manifest.json) |
 
-Archives are locked per array. `[ ok ]` means bit-identical, and `[~ok ]` means
-equal within 1e-6 relative tolerance (block sums), which is the expected
-outcome on a different NumPy/SciPy/BLAS build. The caches were built with the
-package versions recorded under `environment` in the lock, which are newer than
-the pins in `requirements.txt`. After an intentional preprocessing change,
-rebuild with `build --force` and run `python scripts/reproduce_caches.py lock`.
-Results and the scientific decision are documented in
-[`reports/E2_epoch_aggregation.md`](reports/E2_epoch_aggregation.md).
+See the [FE claim ledger](reports/fe_p3/so_claim.md) for paired estimates and
+their inferential scope. The [FE-P3 environment lock](reports/fe_p3/requirements-resolved.lock)
+records Python dependencies used for the final FE analyses.
+
+## Reproducibility assets
+
+- Configurations: `config/phase1_p1_*.yaml`
+- Fixed manifests: `manifests/`
+- Executable pipelines: `scripts/run_phase1_p1_*.py`
+- Feature implementations: `src/phase1_*.py`
+- Unit and leakage tests: `tests/`
+- Generated reports: `reports/`
+- Generated fold metrics and predictions: `results/`
+
+Fetch or verify the 267 raw files locked for ds004504. The Parkinson evaluations
+use separate locked subject folds and inputs.
+
+```bash
+python scripts/reproduce_caches.py fetch --dataset ds004504
+python scripts/reproduce_caches.py verify
+```
+
+Legacy E0.6/E2, compact-CNN, Parkinson Phase 5/6, and prototype experiment
+implementations were removed after P1.4 because they are not part of the
+current comparison protocol.
+
+Generated reports, model outputs, plots, and caches are intentionally ignored by Git.
+Raw EEG data are never committed.

@@ -1,0 +1,1955 @@
+load delta/covariance
+base LOSO delta/covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO delta/covariance/logeuclid
+base LOSO delta/covariance/euclid
+load delta/correlation
+base LOSO delta/correlation/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO delta/correlation/logeuclid
+base LOSO delta/correlation/euclid
+load delta/cross_covariance
+base LOSO delta/cross_covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO delta/cross_covariance/logeuclid
+base LOSO delta/cross_covariance/euclid
+load delta/cross_correlation
+base LOSO delta/cross_correlation/riemann
+base LOSO delta/cross_correlation/logeuclid
+base LOSO delta/cross_correlation/euclid
+load delta/csd
+base LOSO delta/csd/riemann
+base LOSO delta/csd/logeuclid
+base LOSO delta/csd/euclid
+load delta/coherence
+base LOSO delta/coherence/riemann
+base LOSO delta/coherence/logeuclid
+base LOSO delta/coherence/euclid
+load delta/mutual_information
+base LOSO delta/mutual_information/riemann
+base LOSO delta/mutual_information/logeuclid
+base LOSO delta/mutual_information/euclid
+load delta/entropy_correlation
+base LOSO delta/entropy_correlation/riemann
+base LOSO delta/entropy_correlation/logeuclid
+base LOSO delta/entropy_correlation/euclid
+load delta/amplitude_envelope_covariance
+base LOSO delta/amplitude_envelope_covariance/riemann
+base LOSO delta/amplitude_envelope_covariance/logeuclid
+base LOSO delta/amplitude_envelope_covariance/euclid
+load delta/amplitude_envelope_correlation
+base LOSO delta/amplitude_envelope_correlation/riemann
+base LOSO delta/amplitude_envelope_correlation/logeuclid
+base LOSO delta/amplitude_envelope_correlation/euclid
+load delta/plv
+base LOSO delta/plv/riemann
+base LOSO delta/plv/logeuclid
+base LOSO delta/plv/euclid
+load delta/wplv
+base LOSO delta/wplv/riemann
+base LOSO delta/wplv/logeuclid
+base LOSO delta/wplv/euclid
+load theta/covariance
+base LOSO theta/covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO theta/covariance/logeuclid
+base LOSO theta/covariance/euclid
+load theta/correlation
+base LOSO theta/correlation/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO theta/correlation/logeuclid
+base LOSO theta/correlation/euclid
+load theta/cross_covariance
+base LOSO theta/cross_covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO theta/cross_covariance/logeuclid
+base LOSO theta/cross_covariance/euclid
+load theta/cross_correlation
+base LOSO theta/cross_correlation/riemann
+base LOSO theta/cross_correlation/logeuclid
+base LOSO theta/cross_correlation/euclid
+load theta/csd
+base LOSO theta/csd/riemann
+base LOSO theta/csd/logeuclid
+base LOSO theta/csd/euclid
+load theta/coherence
+base LOSO theta/coherence/riemann
+base LOSO theta/coherence/logeuclid
+base LOSO theta/coherence/euclid
+load theta/mutual_information
+base LOSO theta/mutual_information/riemann
+base LOSO theta/mutual_information/logeuclid
+base LOSO theta/mutual_information/euclid
+load theta/entropy_correlation
+base LOSO theta/entropy_correlation/riemann
+base LOSO theta/entropy_correlation/logeuclid
+base LOSO theta/entropy_correlation/euclid
+load theta/amplitude_envelope_covariance
+base LOSO theta/amplitude_envelope_covariance/riemann
+base LOSO theta/amplitude_envelope_covariance/logeuclid
+base LOSO theta/amplitude_envelope_covariance/euclid
+load theta/amplitude_envelope_correlation
+base LOSO theta/amplitude_envelope_correlation/riemann
+base LOSO theta/amplitude_envelope_correlation/logeuclid
+base LOSO theta/amplitude_envelope_correlation/euclid
+load theta/plv
+base LOSO theta/plv/riemann
+base LOSO theta/plv/logeuclid
+base LOSO theta/plv/euclid
+load theta/wplv
+base LOSO theta/wplv/riemann
+base LOSO theta/wplv/logeuclid
+base LOSO theta/wplv/euclid
+load alpha/covariance
+base LOSO alpha/covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO alpha/covariance/logeuclid
+base LOSO alpha/covariance/euclid
+load alpha/correlation
+base LOSO alpha/correlation/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO alpha/correlation/logeuclid
+base LOSO alpha/correlation/euclid
+load alpha/cross_covariance
+base LOSO alpha/cross_covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO alpha/cross_covariance/logeuclid
+base LOSO alpha/cross_covariance/euclid
+load alpha/cross_correlation
+base LOSO alpha/cross_correlation/riemann
+base LOSO alpha/cross_correlation/logeuclid
+base LOSO alpha/cross_correlation/euclid
+load alpha/csd
+base LOSO alpha/csd/riemann
+base LOSO alpha/csd/logeuclid
+base LOSO alpha/csd/euclid
+load alpha/coherence
+base LOSO alpha/coherence/riemann
+base LOSO alpha/coherence/logeuclid
+base LOSO alpha/coherence/euclid
+load alpha/mutual_information
+base LOSO alpha/mutual_information/riemann
+base LOSO alpha/mutual_information/logeuclid
+base LOSO alpha/mutual_information/euclid
+load alpha/entropy_correlation
+base LOSO alpha/entropy_correlation/riemann
+base LOSO alpha/entropy_correlation/logeuclid
+base LOSO alpha/entropy_correlation/euclid
+load alpha/amplitude_envelope_covariance
+base LOSO alpha/amplitude_envelope_covariance/riemann
+base LOSO alpha/amplitude_envelope_covariance/logeuclid
+base LOSO alpha/amplitude_envelope_covariance/euclid
+load alpha/amplitude_envelope_correlation
+base LOSO alpha/amplitude_envelope_correlation/riemann
+base LOSO alpha/amplitude_envelope_correlation/logeuclid
+base LOSO alpha/amplitude_envelope_correlation/euclid
+load alpha/plv
+base LOSO alpha/plv/riemann
+base LOSO alpha/plv/logeuclid
+base LOSO alpha/plv/euclid
+load alpha/wplv
+base LOSO alpha/wplv/riemann
+base LOSO alpha/wplv/logeuclid
+base LOSO alpha/wplv/euclid
+load beta/covariance
+base LOSO beta/covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO beta/covariance/logeuclid
+base LOSO beta/covariance/euclid
+load beta/correlation
+base LOSO beta/correlation/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO beta/correlation/logeuclid
+base LOSO beta/correlation/euclid
+load beta/cross_covariance
+base LOSO beta/cross_covariance/riemann
+base LOSO beta/cross_covariance/logeuclid
+base LOSO beta/cross_covariance/euclid
+load beta/cross_correlation
+base LOSO beta/cross_correlation/riemann
+base LOSO beta/cross_correlation/logeuclid
+base LOSO beta/cross_correlation/euclid
+load beta/csd
+base LOSO beta/csd/riemann
+base LOSO beta/csd/logeuclid
+base LOSO beta/csd/euclid
+load beta/coherence
+base LOSO beta/coherence/riemann
+base LOSO beta/coherence/logeuclid
+base LOSO beta/coherence/euclid
+load beta/mutual_information
+base LOSO beta/mutual_information/riemann
+base LOSO beta/mutual_information/logeuclid
+base LOSO beta/mutual_information/euclid
+load beta/entropy_correlation
+base LOSO beta/entropy_correlation/riemann
+base LOSO beta/entropy_correlation/logeuclid
+base LOSO beta/entropy_correlation/euclid
+load beta/amplitude_envelope_covariance
+base LOSO beta/amplitude_envelope_covariance/riemann
+base LOSO beta/amplitude_envelope_covariance/logeuclid
+base LOSO beta/amplitude_envelope_covariance/euclid
+load beta/amplitude_envelope_correlation
+base LOSO beta/amplitude_envelope_correlation/riemann
+base LOSO beta/amplitude_envelope_correlation/logeuclid
+base LOSO beta/amplitude_envelope_correlation/euclid
+load beta/plv
+base LOSO beta/plv/riemann
+base LOSO beta/plv/logeuclid
+base LOSO beta/plv/euclid
+load beta/wplv
+base LOSO beta/wplv/riemann
+base LOSO beta/wplv/logeuclid
+base LOSO beta/wplv/euclid
+load gamma/covariance
+base LOSO gamma/covariance/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO gamma/covariance/logeuclid
+base LOSO gamma/covariance/euclid
+load gamma/correlation
+base LOSO gamma/correlation/riemann
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+/home/mluser/miniconda3/lib/python3.11/site-packages/pyriemann/geometry/base.py:105: UserWarning: Convergence not reached
+  return func(X, *args, **kwargs)
+base LOSO gamma/correlation/logeuclid
+base LOSO gamma/correlation/euclid
+load gamma/cross_covariance
+base LOSO gamma/cross_covariance/riemann
+base LOSO gamma/cross_covariance/logeuclid
+base LOSO gamma/cross_covariance/euclid
+load gamma/cross_correlation
+base LOSO gamma/cross_correlation/riemann
+base LOSO gamma/cross_correlation/logeuclid
+base LOSO gamma/cross_correlation/euclid
+load gamma/csd
+base LOSO gamma/csd/riemann
+base LOSO gamma/csd/logeuclid
+base LOSO gamma/csd/euclid
+load gamma/coherence
+base LOSO gamma/coherence/riemann
+base LOSO gamma/coherence/logeuclid
+base LOSO gamma/coherence/euclid
+load gamma/mutual_information
+base LOSO gamma/mutual_information/riemann
+base LOSO gamma/mutual_information/logeuclid
+base LOSO gamma/mutual_information/euclid
+load gamma/entropy_correlation
+base LOSO gamma/entropy_correlation/riemann
+base LOSO gamma/entropy_correlation/logeuclid
+base LOSO gamma/entropy_correlation/euclid
+load gamma/amplitude_envelope_covariance
+base LOSO gamma/amplitude_envelope_covariance/riemann
+base LOSO gamma/amplitude_envelope_covariance/logeuclid
+base LOSO gamma/amplitude_envelope_covariance/euclid
+load gamma/amplitude_envelope_correlation
+base LOSO gamma/amplitude_envelope_correlation/riemann
+base LOSO gamma/amplitude_envelope_correlation/logeuclid
+base LOSO gamma/amplitude_envelope_correlation/euclid
+load gamma/plv
+base LOSO gamma/plv/riemann
+base LOSO gamma/plv/logeuclid
+base LOSO gamma/plv/euclid
+load gamma/wplv
+base LOSO gamma/wplv/riemann
+base LOSO gamma/wplv/logeuclid
+base LOSO gamma/wplv/euclid
+ band                         metric  distance  n_subjects  accuracy  sensitivity_ftd  specificity_ad   f1_ftd  roc_auc
+delta               cross_covariance logeuclid          59  0.610169         0.521739        0.666667 0.510638 0.666667
+ beta                      coherence logeuclid          59  0.610169         0.521739        0.666667 0.510638 0.648551
+delta            entropy_correlation logeuclid          59  0.711864         0.652174        0.750000 0.638298 0.647343
+gamma                     covariance   riemann          59  0.661017         0.565217        0.722222 0.565217 0.646135
+gamma                    correlation   riemann          59  0.661017         0.565217        0.722222 0.565217 0.646135
+delta            entropy_correlation   riemann          59  0.661017         0.608696        0.694444 0.583333 0.636473
+gamma               cross_covariance   riemann          59  0.627119         0.565217        0.666667 0.541667 0.634058
+theta              cross_correlation   riemann          59  0.593220         0.739130        0.500000 0.586207 0.634058
+delta             mutual_information   riemann          59  0.644068         0.565217        0.694444 0.553191 0.632850
+theta              cross_correlation logeuclid          59  0.593220         0.739130        0.500000 0.586207 0.632850
+delta                            plv    euclid          59  0.627119         0.521739        0.694444 0.521739 0.631643
+delta               cross_covariance   riemann          59  0.610169         0.478261        0.694444 0.488889 0.629227
+delta             mutual_information logeuclid          59  0.644068         0.565217        0.694444 0.553191 0.629227
+ beta                    correlation   riemann          59  0.627119         0.565217        0.666667 0.541667 0.626812
+ beta                     covariance   riemann          59  0.627119         0.565217        0.666667 0.541667 0.626812
+theta amplitude_envelope_correlation    euclid          59  0.610169         0.782609        0.500000 0.610169 0.625604
+alpha                      coherence   riemann          59  0.610169         0.565217        0.638889 0.530612 0.625604
+ beta            entropy_correlation    euclid          59  0.559322         0.434783        0.638889 0.434783 0.620773
+delta             mutual_information    euclid          59  0.644068         0.565217        0.694444 0.553191 0.620773
+delta                           wplv    euclid          59  0.610169         0.434783        0.722222 0.465116 0.619565
+alpha                      coherence logeuclid          59  0.576271         0.478261        0.638889 0.468085 0.611111
+ beta            entropy_correlation   riemann          59  0.593220         0.521739        0.638889 0.500000 0.611111
+theta               cross_covariance logeuclid          59  0.627119         0.565217        0.666667 0.541667 0.611111
+delta                           wplv   riemann          59  0.610169         0.521739        0.666667 0.510638 0.609903
+gamma               cross_covariance logeuclid          59  0.644068         0.695652        0.611111 0.603774 0.609903
+theta               cross_covariance   riemann          59  0.644068         0.565217        0.694444 0.553191 0.609903
+delta                           wplv logeuclid          59  0.525424         0.304348        0.666667 0.333333 0.607488
+theta                     covariance logeuclid          59  0.576271         0.521739        0.611111 0.489796 0.606280
+theta                    correlation logeuclid          59  0.576271         0.521739        0.611111 0.489796 0.606280
+delta                    correlation logeuclid          59  0.593220         0.478261        0.666667 0.478261 0.605072
+delta                     covariance logeuclid          59  0.593220         0.521739        0.638889 0.500000 0.603865
+delta              cross_correlation logeuclid          59  0.559322         0.652174        0.500000 0.535714 0.602657
+delta              cross_correlation   riemann          59  0.559322         0.652174        0.500000 0.535714 0.601449
+delta                            plv   riemann          59  0.593220         0.565217        0.611111 0.520000 0.600242
+ beta            entropy_correlation logeuclid          59  0.610169         0.521739        0.666667 0.510638 0.599034
+theta  amplitude_envelope_covariance logeuclid          59  0.542373         0.478261        0.583333 0.448980 0.597826
+theta amplitude_envelope_correlation logeuclid          59  0.542373         0.478261        0.583333 0.448980 0.596618
+theta                    correlation    euclid          59  0.542373         0.608696        0.500000 0.509091 0.595411
+gamma                            plv logeuclid          59  0.610169         0.521739        0.666667 0.510638 0.592995
+theta                      coherence logeuclid          59  0.542373         0.478261        0.583333 0.448980 0.585749
+theta             mutual_information logeuclid          59  0.661017         0.521739        0.750000 0.545455 0.583333
+alpha               cross_covariance   riemann          59  0.593220         0.565217        0.611111 0.520000 0.583333
+delta            entropy_correlation    euclid          59  0.542373         0.434783        0.611111 0.425532 0.582126
+delta                            plv logeuclid          59  0.525424         0.391304        0.611111 0.391304 0.580918
+ beta             mutual_information logeuclid          59  0.593220         0.521739        0.638889 0.500000 0.579710
+theta             mutual_information   riemann          59  0.644068         0.478261        0.750000 0.511628 0.579710
+ beta             mutual_information   riemann          59  0.593220         0.521739        0.638889 0.500000 0.576087
+alpha                            plv    euclid          59  0.542373         0.478261        0.583333 0.448980 0.576087
+alpha                            csd   riemann          59  0.593220         0.391304        0.722222 0.428571 0.576087
+theta             mutual_information    euclid          59  0.610169         0.434783        0.722222 0.465116 0.576087
+delta amplitude_envelope_correlation logeuclid          59  0.576271         0.434783        0.666667 0.444444 0.574879
+gamma                    correlation    euclid          59  0.694915         0.391304        0.888889 0.500000 0.574879
+delta                      coherence   riemann          59  0.576271         0.434783        0.666667 0.444444 0.573671
+delta  amplitude_envelope_covariance logeuclid          59  0.576271         0.434783        0.666667 0.444444 0.573671
+delta                            csd logeuclid          59  0.559322         0.130435        0.833333 0.187500 0.573671
+alpha             mutual_information logeuclid          59  0.576271         0.434783        0.666667 0.444444 0.572464
+alpha             mutual_information    euclid          59  0.627119         0.565217        0.666667 0.541667 0.572464
+ beta                      coherence   riemann          59  0.576271         0.521739        0.611111 0.489796 0.566425
+gamma                           wplv logeuclid          59  0.576271         0.043478        0.916667 0.074074 0.565821
+ beta             mutual_information    euclid          59  0.559322         0.478261        0.611111 0.458333 0.565217
+delta                    correlation    euclid          59  0.559322         0.478261        0.611111 0.458333 0.562802
+alpha             mutual_information   riemann          59  0.576271         0.478261        0.638889 0.468085 0.562802
+alpha amplitude_envelope_correlation   riemann          59  0.593220         0.521739        0.638889 0.500000 0.562802
+theta amplitude_envelope_correlation   riemann          59  0.542373         0.478261        0.583333 0.448980 0.562802
+alpha  amplitude_envelope_covariance   riemann          59  0.593220         0.521739        0.638889 0.500000 0.562802
+theta  amplitude_envelope_covariance   riemann          59  0.542373         0.478261        0.583333 0.448980 0.562802
+alpha                            plv logeuclid          59  0.525424         0.347826        0.638889 0.363636 0.562802
+gamma                           wplv    euclid          59  0.576271         0.434783        0.666667 0.444444 0.561594
+delta  amplitude_envelope_covariance   riemann          59  0.542373         0.434783        0.611111 0.425532 0.561594
+delta amplitude_envelope_correlation   riemann          59  0.542373         0.434783        0.611111 0.425532 0.561594
+theta                      coherence   riemann          59  0.525424         0.478261        0.555556 0.440000 0.561594
+theta                           wplv    euclid          59  0.644068         0.478261        0.750000 0.511628 0.560386
+alpha                            plv   riemann          59  0.542373         0.434783        0.611111 0.425532 0.560386
+delta                      coherence logeuclid          59  0.559322         0.434783        0.638889 0.434783 0.559179
+gamma                    correlation logeuclid          59  0.542373         0.434783        0.611111 0.425532 0.557971
+gamma                      coherence logeuclid          59  0.610169         0.478261        0.694444 0.488889 0.557971
+gamma                     covariance logeuclid          59  0.542373         0.478261        0.583333 0.448980 0.557971
+theta                            plv    euclid          59  0.610169         0.478261        0.694444 0.488889 0.556763
+gamma                            plv   riemann          59  0.593220         0.434783        0.694444 0.454545 0.556763
+gamma                            plv    euclid          59  0.576271         0.478261        0.638889 0.468085 0.556763
+alpha                    correlation logeuclid          59  0.559322         0.521739        0.583333 0.480000 0.555556
+gamma             mutual_information    euclid          59  0.627119         0.434783        0.750000 0.476190 0.551932
+gamma            entropy_correlation    euclid          59  0.576271         0.434783        0.666667 0.444444 0.550725
+delta                            csd   riemann          59  0.559322         0.478261        0.611111 0.458333 0.548309
+alpha               cross_covariance logeuclid          59  0.525424         0.391304        0.611111 0.391304 0.544686
+alpha amplitude_envelope_correlation logeuclid          59  0.559322         0.434783        0.638889 0.434783 0.543478
+alpha                     covariance logeuclid          59  0.559322         0.521739        0.583333 0.480000 0.542271
+alpha                           wplv    euclid          59  0.525424         0.391304        0.611111 0.391304 0.541063
+alpha  amplitude_envelope_covariance logeuclid          59  0.559322         0.434783        0.638889 0.434783 0.541063
+alpha            entropy_correlation    euclid          59  0.593220         0.521739        0.638889 0.500000 0.539855
+gamma                      coherence   riemann          59  0.559322         0.434783        0.638889 0.434783 0.538647
+alpha              cross_correlation    euclid          59  0.559322         0.304348        0.722222 0.350000 0.538647
+theta                           wplv logeuclid          59  0.559322         0.391304        0.666667 0.409091 0.538647
+gamma                           wplv   riemann          59  0.542373         0.434783        0.611111 0.425532 0.537440
+ beta                            csd   riemann          59  0.508475         0.347826        0.611111 0.355556 0.531401
+alpha                    correlation   riemann          59  0.559322         0.521739        0.583333 0.480000 0.526570
+alpha                     covariance   riemann          59  0.559322         0.521739        0.583333 0.480000 0.526570
+gamma              cross_correlation    euclid          59  0.661017         0.217391        0.944444 0.333333 0.526570
+alpha                           wplv   riemann          59  0.559322         0.391304        0.666667 0.409091 0.526570
+ beta                            csd logeuclid          59  0.423729         0.652174        0.277778 0.468750 0.525362
+gamma                            csd logeuclid          59  0.593220         0.217391        0.833333 0.294118 0.525362
+theta              cross_correlation    euclid          59  0.525424         0.652174        0.444444 0.517241 0.525362
+theta                            plv logeuclid          59  0.542373         0.391304        0.638889 0.400000 0.524155
+delta amplitude_envelope_correlation    euclid          59  0.508475         0.347826        0.611111 0.355556 0.524155
+alpha            entropy_correlation   riemann          59  0.542373         0.391304        0.638889 0.400000 0.522947
+gamma            entropy_correlation   riemann          59  0.576271         0.391304        0.694444 0.418605 0.521739
+theta                    correlation   riemann          59  0.525424         0.434783        0.583333 0.416667 0.521739
+theta                     covariance   riemann          59  0.525424         0.434783        0.583333 0.416667 0.521739
+alpha            entropy_correlation logeuclid          59  0.508475         0.391304        0.583333 0.382979 0.519324
+gamma            entropy_correlation logeuclid          59  0.525424         0.347826        0.638889 0.363636 0.519324
+delta              cross_correlation    euclid          59  0.508475         0.434783        0.555556 0.408163 0.515700
+alpha amplitude_envelope_correlation    euclid          59  0.491525         0.173913        0.694444 0.210526 0.513285
+theta                      coherence    euclid          59  0.423729         0.913043        0.111111 0.552632 0.512077
+ beta                    correlation logeuclid          59  0.542373         0.434783        0.611111 0.425532 0.509662
+theta            entropy_correlation logeuclid          59  0.508475         0.304348        0.638889 0.325581 0.508454
+ beta                     covariance logeuclid          59  0.542373         0.434783        0.611111 0.425532 0.508454
+theta                           wplv   riemann          59  0.542373         0.347826        0.666667 0.372093 0.507246
+delta                    correlation   riemann          59  0.491525         0.478261        0.500000 0.423077 0.507246
+delta                     covariance   riemann          59  0.491525         0.478261        0.500000 0.423077 0.507246
+alpha              cross_correlation logeuclid          59  0.576271         0.260870        0.777778 0.324324 0.506039
+gamma              cross_correlation logeuclid          59  0.644068         0.173913        0.944444 0.275862 0.506039
+ beta  amplitude_envelope_covariance logeuclid          59  0.491525         0.347826        0.583333 0.347826 0.506039
+alpha              cross_correlation   riemann          59  0.576271         0.260870        0.777778 0.324324 0.504831
+ beta amplitude_envelope_correlation logeuclid          59  0.491525         0.347826        0.583333 0.347826 0.504831
+gamma              cross_correlation   riemann          59  0.644068         0.173913        0.944444 0.275862 0.504831
+theta                            plv   riemann          59  0.474576         0.347826        0.555556 0.340426 0.502415
+gamma             mutual_information   riemann          59  0.559322         0.347826        0.694444 0.380952 0.501208
+delta               cross_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+delta                     covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+delta  amplitude_envelope_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+delta                            csd    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+theta               cross_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+gamma amplitude_envelope_correlation   riemann          59  0.508475         0.391304        0.583333 0.382979 0.500000
+gamma  amplitude_envelope_covariance   riemann          59  0.508475         0.391304        0.583333 0.382979 0.500000
+gamma  amplitude_envelope_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+theta                            csd    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+theta                     covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+ beta               cross_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+gamma                            csd    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+gamma               cross_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+alpha                            csd    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+ beta                     covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+theta  amplitude_envelope_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+alpha                     covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+alpha               cross_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+alpha                      coherence    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+alpha  amplitude_envelope_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+gamma                      coherence    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+ beta                      coherence    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+ beta  amplitude_envelope_covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+gamma                     covariance    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+ beta                            csd    euclid          59  0.389831         1.000000        0.000000 0.560976 0.500000
+alpha                    correlation    euclid          59  0.525424         0.260870        0.694444 0.300000 0.495169
+ beta  amplitude_envelope_covariance   riemann          59  0.508475         0.434783        0.555556 0.408163 0.493961
+ beta amplitude_envelope_correlation   riemann          59  0.508475         0.434783        0.555556 0.408163 0.493961
+ beta                    correlation    euclid          59  0.542373         0.347826        0.666667 0.372093 0.486715
+gamma             mutual_information logeuclid          59  0.559322         0.347826        0.694444 0.380952 0.485507
+theta            entropy_correlation   riemann          59  0.491525         0.347826        0.583333 0.347826 0.483092
+theta                            csd   riemann          59  0.474576         0.347826        0.555556 0.340426 0.483092
+gamma                            csd   riemann          59  0.508475         0.391304        0.583333 0.382979 0.483092
+ beta                            plv   riemann          59  0.508475         0.347826        0.611111 0.355556 0.479469
+ beta               cross_covariance   riemann          59  0.525424         0.434783        0.583333 0.416667 0.477053
+gamma amplitude_envelope_correlation logeuclid          59  0.491525         0.347826        0.583333 0.347826 0.475845
+alpha                           wplv logeuclid          59  0.576271         0.260870        0.777778 0.324324 0.475845
+gamma  amplitude_envelope_covariance logeuclid          59  0.508475         0.347826        0.611111 0.355556 0.474638
+ beta                            plv logeuclid          59  0.508475         0.565217        0.472222 0.472727 0.472222
+ beta                           wplv    euclid          59  0.491525         0.434783        0.527778 0.400000 0.469807
+ beta               cross_covariance logeuclid          59  0.491525         0.347826        0.583333 0.347826 0.463768
+ beta                           wplv   riemann          59  0.457627         0.347826        0.527778 0.333333 0.451691
+ beta                            plv    euclid          59  0.559322         0.478261        0.611111 0.458333 0.440821
+theta                            csd logeuclid          59  0.491525         0.347826        0.583333 0.347826 0.433575
+ beta                           wplv logeuclid          59  0.610169         0.173913        0.888889 0.258065 0.432367
+theta            entropy_correlation    euclid          59  0.474576         0.304348        0.583333 0.311111 0.427536
+gamma amplitude_envelope_correlation    euclid          59  0.644068         0.304348        0.861111 0.400000 0.420290
+alpha                            csd logeuclid          59  0.491525         0.130435        0.722222 0.166667 0.404589
+ beta              cross_correlation logeuclid          59  0.491525         0.173913        0.694444 0.210526 0.398551
+ beta              cross_correlation   riemann          59  0.491525         0.173913        0.694444 0.210526 0.398551
+ beta amplitude_envelope_correlation    euclid          59  0.474576         0.173913        0.666667 0.205128 0.381643
+ beta              cross_correlation    euclid          59  0.491525         0.173913        0.694444 0.210526 0.381643
+delta                      coherence    euclid          59  0.610169         0.000000        1.000000 0.000000 0.161836

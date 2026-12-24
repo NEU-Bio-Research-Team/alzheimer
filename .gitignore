@@ -17,6 +17,6 @@ env/
 figures/
 reports/
 results/*
-# Small, deterministic subject manifests; caches are rebuilt by scripts/reproduce_caches.py
-!results/05_parkinson_subject_split.csv
-!results/E2_subject_split_manifest.csv
+
+# Parkinson P0 generated EEG cache
+/cache/ds004584/

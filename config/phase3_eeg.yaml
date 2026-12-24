@@ -1,0 +1,10 @@
+seed: 20260101
+bootstrap_draws: 2000
+classification_C: [0.01, 0.1, 1.0, 10.0]
+ridge_alpha: [0.1, 1.0, 10.0, 100.0]
+regression_outer_folds: 5
+regression_inner_folds: 3
+regression_repeats: 5
+pd_preserved_moca_min: 26
+pd_preserved_moca_min_class_count: 20
+pd_qc_alternative_upper_uv: 125.0

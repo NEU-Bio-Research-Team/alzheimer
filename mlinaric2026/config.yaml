@@ -1,0 +1,77 @@
+dataset:
+  accession: ds004504
+  version: 1.0.5
+  doi: "10.18112/openneuro.ds004504.v1.0.5"
+  snapshot_git_sha: "9b09fc8c0d72b0e619653dde75d84f5c863ecf1d"
+  root: ../data/01_raw/ds004504
+  derivatives_dir: derivatives
+  participants_file: participants.tsv
+  checksum_manifest: checksums/ds004504-v1.0.5-derivatives.sha256
+  checksum_manifest_sha256: "2ae6da0afd7c1a765c6fb9002ea16c767200af5facde07fc3b9ddf05d01fa4af"
+  classes: [A, F]
+  label_mapping: {A: 0, F: 1}
+
+signal:
+  sampling_rate_hz: 500
+  channels: [Fp1, Fp2, F7, F3, Fz, F4, F8, T3, C3, Cz, C4, T4, T5, P3, Pz, P4, T6, O1, O2]
+  epoch_seconds: 5.0
+  average_reference: true
+  bandpass_order: 4
+  zero_phase: true
+  bands_hz:
+    delta: [0.5, 4.0]
+    theta: [4.0, 8.0]
+    alpha: [8.0, 14.0]
+    beta: [14.0, 30.0]
+    gamma: [30.0, 45.0]
+
+autoreject:
+  # The article names AutoReject but does not publish its settings. These are
+  # explicit defaults of this reimplementation, not claimed author settings.
+  enabled: true
+  n_interpolate: [1, 4, 8]
+  consensus: [0.2, 0.4, 0.6, 0.8]
+  cv: 10
+  random_state: 42
+  n_jobs: -1
+
+connectivity:
+  metrics: [covariance, correlation, cross_covariance, cross_correlation, csd, coherence, mutual_information, entropy_correlation, amplitude_envelope_covariance, amplitude_envelope_correlation, plv, wplv]
+  welch_nperseg: 500
+  welch_overlap: 0.5
+  cross_covariance_normalization: biased
+  nearest_spd_epsilon: 1.0e-10
+
+evaluation:
+  positive_class: F
+  threshold: 0.5
+  # Evaluation-boundary repair after loading float32 caches. This bounds the
+  # condition number and prevents unstable eigenvalues in matrix logarithms.
+  spd_floor_relative: 1.0e-6
+  distance_metrics: [riemann, logeuclid, euclid]
+  stacking_distance: logeuclid
+  inner_folds: 5
+  random_state: 42
+  filter_keep_fraction: 0.5
+  selection_min_improvement: 1.0e-6
+  logistic_alpha: 1.0
+  logistic_l1_ratio: 0.15
+  logistic_max_iter: 10000
+  # Paper-reported AD/FTD reduction after the base-model analysis.
+  stacking_bands: [delta, alpha, gamma]
+  stacking_metrics: [correlation, cross_correlation, coherence, entropy_correlation, amplitude_envelope_correlation, wplv]
+
+paper_targets:
+  retained_epochs: {A: 5445, F: 3182, C: 3182}
+  ad_ftd_stacked_roc_auc: 0.6510
+  ad_ftd_best_base:
+    band: delta
+    metric: cross_correlation
+    distance: logeuclid
+    roc_auc: 0.7065
+  ad_ftd_refit_selected_feature: alpha__coherence
+
+paths:
+  cache_dir: cache
+  results_dir: results
+

@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: lal2024-reproduction
+Version: 0.1.0
+Summary: Leakage-safe reproduction of Lal et al. (2024) for AD versus FTD EEG
+Requires-Python: <3.13,>=3.11
+Requires-Dist: imbalanced-learn==0.12.3
+Requires-Dist: matplotlib==3.8.4
+Requires-Dist: mne==1.7.0
+Requires-Dist: numpy==1.26.4
+Requires-Dist: pandas==2.2.2
+Requires-Dist: PyYAML==6.0.1
+Requires-Dist: scikit-learn==1.4.2
+Requires-Dist: scipy==1.13.0
+Requires-Dist: xgboost==2.1.1

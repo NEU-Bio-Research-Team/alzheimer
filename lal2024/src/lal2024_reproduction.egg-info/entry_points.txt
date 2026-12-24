@@ -1,0 +1,2 @@
+[console_scripts]
+lal2024 = lal2024.cli:main

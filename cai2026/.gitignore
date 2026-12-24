@@ -1,0 +1,10 @@
+.venv/
+cache/
+results/*.csv
+results/*.json
+results/*.png
+logs/*.log
+*.egg-info/
+__pycache__/
+.pytest_cache/
+

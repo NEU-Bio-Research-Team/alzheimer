@@ -1,0 +1,8 @@
+seed: 20260101
+C: [0.0001, 0.001, 0.01, 0.1, 1, 10, 100]
+shrinkage: [LW, 0.05, 0.1, 0.2]
+bootstrap_draws: 2000
+mlinaric:
+  repeats: 10
+  folds: 5
+  pilot_permutations: 1

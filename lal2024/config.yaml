@@ -1,0 +1,69 @@
+dataset:
+  accession: ds004504
+  version: 1.0.9
+  doi: "10.18112/openneuro.ds004504.v1.0.9"
+  snapshot_git_sha: "63b2ec152bc3cd4487d131124f10f767ebe543bc"
+  root: ../data/01_raw/ds004504
+  derivatives_dir: derivatives
+  participants_file: participants.tsv
+  checksum_manifest: checksums/ds004504-v1.0.9-derivatives.sha256
+  checksum_manifest_sha256: "4ef69150b9cc533e80fe9b18cb7666a582e0f90cdfc82a120f11e5a4d533d960"
+  classes: [A, F]
+  label_mapping:
+    A: 0
+    F: 1
+
+signal:
+  sampling_rate_hz: 500
+  channels: [Fp1, Fp2, F7, F3, Fz, F4, F8, T3, C3, Cz, C4, T4, T5, P3, Pz, P4, T6, O1, O2]
+  window_seconds: 1.0
+  overlaps: [0.50, 0.90]
+  # Figure 1 of Lal et al. shows 1--40 Hz after the provider derivatives.
+  # Set to null to use the derivatives exactly as distributed (0.5--45 Hz).
+  analysis_bandpass_hz: [1.0, 40.0]
+
+features:
+  names: [svd_entropy, hfd, zcr, dfa, hjorth]
+  svd_order: 3
+  svd_delay: 1
+  svd_normalize: false
+  hfd_kmax: 10
+  dfa_min_scale: 4
+  dfa_max_scale_fraction: 0.10
+  dfa_n_scales: 10
+  chunk_windows: 128
+
+evaluation:
+  test_size: 0.20
+  seeds: [11, 22, 33, 44, 55]
+  requested_cv_folds: 15
+  positive_class: F
+  subject_probability_aggregation: mean
+  smote_k_neighbors: 5
+
+classifiers:
+  names: [knn, rf, xgboost, extra_trees]
+  knn:
+    n_neighbors: 6
+    metric: euclidean
+    p: 2
+    weights: uniform
+    leaf_size: 30
+  rf:
+    n_estimators: 300
+    n_jobs: -1
+  extra_trees:
+    n_estimators: 300
+    n_jobs: -1
+  xgboost:
+    n_estimators: 300
+    learning_rate: 0.05
+    max_depth: 6
+    subsample: 1.0
+    colsample_bytree: 1.0
+    n_jobs: -1
+
+paths:
+  cache_dir: cache
+  results_dir: results
+

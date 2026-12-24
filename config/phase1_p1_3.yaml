@@ -1,0 +1,34 @@
+feature_extraction:
+  source_config: config/biology_guided.yaml
+  spectral_cache: results/phase1_p1_2_spectral_features.npz
+  spectral_key: relative_e0
+  negative_debiased_wpli_policy: clip_to_zero
+  graph_level: five_regions
+
+reliability_gate:
+  minimum_median_split_half_spearman: 0.3
+  minimum_fraction_positive_reliability: 0.7
+  maximum_missing_feature_fraction: 0.0
+
+evaluation:
+  outer_splits: 3
+  outer_repeats: 3
+  inner_splits: 3
+  split_seed: 42
+  models:
+    rbf_svm:
+      c_values: [0.1, 1.0, 10.0]
+
+selection_gate:
+  require_reliability_gate: true
+  require_positive_mean_paired_ba: true
+  require_positive_bootstrap_ci_lower: true
+
+outputs:
+  graph_cache: results/phase1_p1_3_graph_features.npz
+  diagnostics: results/phase1_p1_3_graph_diagnostics.csv
+  fold_metrics: results/phase1_p1_3_fold_metrics.csv
+  subject_predictions: results/phase1_p1_3_subject_predictions.csv
+  paired_comparisons: results/phase1_p1_3_paired_comparisons.csv
+  decision: results/phase1_p1_3_decision.json
+  report: reports/phase1_p1_3_graph_connectivity.md

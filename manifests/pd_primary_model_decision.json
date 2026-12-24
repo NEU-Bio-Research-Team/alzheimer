@@ -1,0 +1,21 @@
+{
+  "dataset": "ds004584",
+  "primary_model": "B0",
+  "primary_metric": "balanced_accuracy",
+  "primary_epoch_selection": "fixed-10",
+  "cohort_size": 116,
+  "b0_ba": 0.6202888655462184,
+  "b2_ba": 0.6088077731092436,
+  "b2_minus_b0_ba": -0.011481092436974797,
+  "paired_subject_bootstrap_conditional_95": [
+    -0.02152744759454025,
+    -0.0021713822212034526
+  ],
+  "sha256": {
+    "config/phase0_p0.yaml": "b7d7083d70b49cbd7652ad3f192f9d83c3fd66144ebfa205d2753eebb56adf22",
+    "manifests/pd_ds004584_splits.json": "26a8f2da5f3b3100fb8f55f028ee66509677ab163df82641e0f9853ef1044df7",
+    "cache/ds004584/qc_pass.json": "b21fe05dbede225a33ca4e28a0de8cb02fe1795054c49bc3813ba351262464e4",
+    "results/p1_pd_b0_ds004584.json": "ee912640725e2593ce47ddf635fec00536810680d9249a548628dc2d6c9d18e2",
+    "results/p2_pd_b2_ds004584.json": "b00ad112d336d28eb6c6343b41bed9394cec3a1b835d22ae0ee081537f3b6bff"
+  }
+}

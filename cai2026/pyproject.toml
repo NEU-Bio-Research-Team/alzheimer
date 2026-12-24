@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=80", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cai2026-reproduction"
+version = "0.1.0"
+description = "Auditable reproduction of Cai et al. (2026) multidimensional EEG analysis"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "imbalanced-learn==0.14.2",
+  "matplotlib==3.8.4",
+  "mne==1.13.2",
+  "networkx==3.6.1",
+  "numpy==2.4.6",
+  "pandas==3.1.0",
+  "PyYAML==6.0.3",
+  "scikit-learn==1.4.2",
+  "scipy==1.17.1",
+  "shap==0.50.0",
+  "statsmodels==0.14.5",
+  "xgboost==3.1.2",
+]
+
+[project.scripts]
+cai2026 = "cai2026.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+

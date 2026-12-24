@@ -1,0 +1,28 @@
+feature_extraction:
+  source_config: config/biology_guided.yaml
+  representations: [absolute, relative, log_relative]
+  experiments:
+    E0: regional_band_power
+    E1: regional_band_power_plus_theta_alpha_frontal_posterior_paf
+
+evaluation:
+  outer_splits: 3
+  outer_repeats: 3
+  inner_splits: 3
+  split_seed: 42
+  models:
+    logistic_regression:
+      c_values: [0.1, 1.0, 10.0]
+    linear_svm:
+      c_values: [0.01, 0.1, 1.0, 10.0]
+    rbf_svm:
+      c_values: [0.1, 1.0, 10.0]
+  class_weight: balanced
+
+outputs:
+  feature_cache: results/phase1_p1_2_spectral_features.npz
+  diagnostics: results/phase1_p1_2_spectral_diagnostics.csv
+  fold_metrics: results/phase1_p1_2_fold_metrics.csv
+  subject_predictions: results/phase1_p1_2_subject_predictions.csv
+  paired_ablation: results/phase1_p1_2_paired_ablation.csv
+  report: reports/phase1_p1_2_spectral_improvement.md

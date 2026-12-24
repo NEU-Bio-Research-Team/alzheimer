@@ -1,0 +1,122 @@
+paper:
+  doi: "10.1186/s12984-026-01897-9"
+  pmcid: PMC12947498
+  published: "2026-02-01"
+  supplementary_sha256: "58b2e7694c7ba7bf58cb61d3553d96e3bc36b5f528de5d5e7a9b228719d8017c"
+
+dataset:
+  accession: ds004504
+  # The paper does not report a snapshot. This is the local snapshot, not an
+  # attribution of v1.0.9 to the authors.
+  local_version: 1.0.9
+  doi: "10.18112/openneuro.ds004504.v1.0.9"
+  snapshot_git_sha: "63b2ec152bc3cd4487d131124f10f767ebe543bc"
+  download_date: unknown_preexisting_local_snapshot
+  verified_date: "2026-11-14"
+  root: ../data/01_raw/ds004504
+  source: derivatives
+  participants_file: participants.tsv
+  checksum_manifest: manifests/ds004504-v1.0.9-derivatives.sha256
+  checksum_manifest_sha256: "4ef69150b9cc533e80fe9b18cb7666a582e0f90cdfc82a120f11e5a4d533d960"
+  labels: {A: 0, F: 1, C: 2}
+
+signal:
+  sampling_rate_hz: 500
+  channels: [Fp1, Fp2, F3, F4, C3, C4, P3, P4, O1, O2, F7, F8, T3, T4, T5, T6, Fz, Cz, Pz]
+  epoch_seconds: 2.0
+  epoch_overlap: 0.0
+  source_reference: linked_mastoids_from_raw_metadata_unverified_in_derivative
+  additional_broadband_filter: false
+  broadband_hz: [0.5, 45.0]
+  filter_order: 4
+  zero_phase: true
+  bands_hz:
+    delta: [0.5, 4.0]
+    theta: [4.0, 8.0]
+    alpha: [8.0, 13.0]
+    beta: [13.0, 25.0]
+    gamma: [25.0, 45.0]
+
+spectral:
+  mode: absolute
+  window: hamming
+  nperseg: 1000
+  noverlap: 500
+  n_fft: 1024
+  aggregation: trapezoidal_absolute_bandpower_then_mean_windows
+  sensitivity_modes: [absolute, relative]
+
+nonlinear:
+  permutation_entropy_m: 3
+  permutation_entropy_tau: 1
+  permutation_entropy_normalize_ln_factorial: true
+  omega_mode: global_effective_rank
+
+graph:
+  connectivity: ordinary_wpli
+  thresholds: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40]
+  threshold_interpretation: proportional_density
+  binary_graph: true
+  surrogate_algorithm: degree_preserving_double_edge_swap
+  surrogate_count: 100
+  rewires_per_edge: 10
+  disconnected_efficiency: inverse_infinite_distance_is_zero
+  auc_integration: trapezoid_over_density
+
+statistics:
+  posthoc_alpha: 0.016666666666666666
+  cluster_forming_p: 0.05
+  cluster_alpha: 0.05
+  min_cluster_electrodes: 2
+  permutations: 5000
+  random_state: 42
+
+machine_learning:
+  task: AD_vs_FTD
+  positive_class: FTD
+  outer_cv: leave_one_subject_out
+  random_state: 42
+  feature_groups: [spectral, nonlinear, graph, combined]
+  strategies: [lasso, pca]
+  classifiers: [gnb, svm_rbf, xgboost]
+  smote_k_neighbors: 5
+  lasso_penalty: l1
+  lasso_solver: saga
+  lasso_c: 0.1
+  lasso_max_iter: 10000
+  pca_variance: 0.95
+  paper_style_global_prefilter_p: 0.05
+  gnb: {var_smoothing: 1.0e-9}
+  svm_rbf: {C: 1.0, gamma: scale, probability: true}
+  xgboost:
+    n_estimators: 300
+    learning_rate: 0.05
+    max_depth: 3
+    subsample: 1.0
+    colsample_bytree: 1.0
+    n_jobs: -1
+
+paper_targets:
+  lasso:
+    graph:
+      gnb: {accuracy: 0.8136, roc_auc: 0.866}
+      svm_rbf: {accuracy: 0.7458, roc_auc: 0.795}
+      xgboost: {accuracy: 0.7288, roc_auc: 0.818}
+    spectral: {gnb: {accuracy: 0.6780}}
+    nonlinear: {gnb: {accuracy: 0.6610}}
+    combined: {gnb: {accuracy: 0.7627}}
+  pca:
+    graph: {gnb: {accuracy: 0.7288, roc_auc: 0.795}}
+    combined: {gnb: {accuracy: 0.7627, roc_auc: 0.762}}
+
+# These counts came from the reproduction brief but do not occur in the Cai
+# article full text or Supplementary Material 1. They remain audit targets only.
+audit_targets:
+  supplied_epoch_counts: {A: 5445, F: 3182, C: 3182}
+
+paths:
+  cache_dir: cache
+  results_dir: results
+  logs_dir: logs
+  references_dir: references
+

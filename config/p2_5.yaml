@@ -1,0 +1,13 @@
+seed: 20260101
+bootstrap_draws: 2000
+cai: {group: graph, strategy: lasso, classifier: gnb}
+lal:
+  - {overlap: 0.5, feature: dfa, classifier: extra_trees}
+  - {overlap: 0.5, feature: hfd, classifier: rf}
+fe_candidates:
+  - [native, L1]
+  - [native, L4]
+  - [average_projection, L4]
+  - [average_projection_fir, L4]
+  - [native, AIRM λ=0.2]
+  - [native, AIRM λ=0.5]

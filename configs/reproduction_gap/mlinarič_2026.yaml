@@ -1,0 +1,21 @@
+paper_id: mlinaric_2026
+doi: 10.1038/s41598-026-35316-9
+correction_doi: 10.1038/s41598-026-49348-8
+status: approximate_reimplementation
+dataset_version_reported: 1.0.5
+required_input: preprocessed_derivatives
+available_input: raw_v1.0.9_and_subject_covariance_cache
+epoch_seconds: 5
+bands_hz:
+  delta: [0.5, 4]
+  theta: [4, 8]
+  alpha: [8, 14]
+  beta: [14, 30]
+  gamma: [30, 45]
+connectivity_metrics: [covariance, correlation, cross_covariance, cross_correlation, CSD, coherence, mutual_information, entropy_correlation, amplitude_envelope_covariance, amplitude_envelope_correlation, PLV, wPLV]
+outer_evaluation: LOSO_subject
+inner_evaluation: grouped_5_fold
+subject_aggregation: mean_epoch_probability
+threshold: 0.5
+blocked_reason: locked v1.0.5 derivatives and original author code are not publicly linked in the article
+

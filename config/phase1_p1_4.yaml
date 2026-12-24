@@ -1,0 +1,36 @@
+preprocessing:
+  raw_root: data/01_raw/ds004504
+  task: eyesclosed
+  sampling_rate_hz: 250
+  settling_seconds: 3.0
+  bands_hz:
+    delta: [1.0, 4.0]
+    theta: [4.0, 8.0]
+    alpha: [8.0, 13.0]
+    beta: [13.0, 30.0]
+  channels: [Fp1, Fp2, F3, F4, C3, C4, P3, P4, O1, O2, F7, F8, T3, T4, T5, T6, Fz, Cz, Pz]
+  regions:
+    frontal: [Fp1, Fp2, F3, F4, F7, F8, Fz]
+    temporal: [T3, T4, T5, T6]
+    central: [C3, C4, Cz]
+    parietal: [P3, P4, Pz]
+    occipital: [O1, O2]
+  covariance_estimator: ledoit_wolf
+
+evaluation:
+  split_manifest: manifests/phase1_p1_1_nested_splits.csv
+  c_values: [0.1, 1.0, 10.0]
+  svm_kernel: linear
+  class_weight: balanced
+  fusion_inner_tolerance_ba: 0.02
+  split_seed: 42
+
+outputs:
+  covariance_cache: results/phase1_p1_4_covariances.npz
+  diagnostics: results/phase1_p1_4_covariance_diagnostics.csv
+  fold_metrics: results/phase1_p1_4_fold_metrics.csv
+  subject_predictions: results/phase1_p1_4_subject_predictions.csv
+  paired_comparisons: results/phase1_p1_4_paired_comparisons.csv
+  selection: results/phase1_p1_4_branch_selection.csv
+  summary: results/phase1_p1_4_summary.json
+  report: reports/phase1_p1_4_riemannian_hierarchical.md

@@ -1,0 +1,82 @@
+dataset:
+  id: ds004504
+  version: 1.0.9
+  doi: doi:10.18112/openneuro.ds004504.v1.0.9
+  participants_tsv: data/01_raw/ds004504/participants.tsv
+  processed_dir: data/03_processed
+  label_column: Group
+  label_map:
+    A: 0
+    F: 1
+    C: 2
+  class_names:
+    0: AD
+    1: FTD
+    2: HC
+
+baseline_archive:
+  git_commit: 18b1226
+  feature_npz: results/biology_guided_ds004504_features.npz
+  diagnostics_csv: results/biology_guided_ds004504_features_diagnostics.csv
+  metadata_csv: results/biology_guided_ds004504_features_metadata.csv
+  expected_balanced_accuracy:
+    B1_spectral: 0.4793944738389183
+    B2_spectral_connectivity: 0.41457965902410343
+  absolute_tolerance: 1.0e-12
+
+preprocessing:
+  input_tree: raw
+  input_task: eyesclosed
+  source_sampling_rate_hz: 500
+  analysis_sampling_rate_hz: 250
+  filter_hz: [1.0, 40.0]
+  filter_implementation: fourth_order_butterworth_sosfiltfilt
+  acquisition_reference: A1-A2
+  acquisition_filter_hz: [0.4, 50.0]
+  rereference: none
+  ica: none
+  asr: none
+  artifact_rejection: none
+  settling_seconds: 3.0
+  epoch_duration_seconds: 5.0
+  epoch_overlap_seconds: 0.0
+  channels:
+    - Fp1
+    - Fp2
+    - F3
+    - F4
+    - C3
+    - C4
+    - P3
+    - P4
+    - O1
+    - O2
+    - F7
+    - F8
+    - T3
+    - T4
+    - T5
+    - T6
+    - Fz
+    - Pz
+
+evaluation:
+  outer_splits: 3
+  outer_repeats: 3
+  inner_splits: 3
+  split_seed: 42
+  c_values: [0.1, 1.0, 10.0]
+  classifier: L2_logistic_regression
+  class_weight: balanced
+  decision_policy: argmax
+
+outputs:
+  subject_audit: results/phase1_p1_1_subject_audit.csv
+  nested_split_manifest: manifests/phase1_p1_1_nested_splits.csv
+  fold_metrics: results/phase1_p1_1_fold_metrics.csv
+  subject_predictions: results/phase1_p1_1_subject_predictions.csv
+  confusion_matrices: results/phase1_p1_1_confusion_matrices.csv
+  summary: results/phase1_p1_1_summary.json
+  report: reports/phase1_p1_1_audit.md
+  regenerated_feature_cache: results/phase1_p1_1_regenerated_features.npz
+  regeneration_comparison: results/phase1_p1_1_regeneration_comparison.json

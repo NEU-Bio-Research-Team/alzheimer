@@ -1,0 +1,30 @@
+{
+  "status": "frozen",
+  "model_decisions": {
+    "ds004584": "B0 primary",
+    "ds004504": "B0 proposed primary"
+  },
+  "ds004504_ba": {
+    "AD/FTD/HC": {
+      "B0": 0.5738571428571428,
+      "B2": 0.5617619047619048
+    },
+    "AD/FTD": {
+      "B0": 0.5447857142857142,
+      "B2": 0.5483571428571429
+    }
+  },
+  "sha256": {
+    "results/ds004504_b0_b2_dispersion.json": "73a10a16a3eccd1d96fb293ef13137d4f017301e0c85a27a4f629b3428628b59",
+    "reports/ds004504_b0_b2_dispersion.md": "53b29b113a34731349cd7749e8b4b78b650414f0a824be9d67e1ea0174e69c02",
+    "results/pd_all_valid_b2_sensitivity.json": "c65107dde5f35b5dd54dc69dbd71d5a3730e4973ffd40686aafeacdbbc66db43",
+    "reports/pd_primary_model_decision.md": "d39522a53cc4581bf9c56d325f46b297934ca1ef1ed472511a797acbda4f21bb",
+    "manifests/pd_primary_model_decision.json": "be8cdb50f3d8401ff7a41db3c780d57069155638ba4d589f1aae5fc800451bf6",
+    "reports/dispersion_followup_verification.log": "38e3c6f0858e41f420fbd989f08be27c4b4899f82dfc34b86cc8000cd3c877ab",
+    "config/phase1_p1_4.yaml": "21d83f0454f9db58c1413db4420c6d20e3b9bc0587cebd411567059631a5c253",
+    "config/phase0_p0.yaml": "b7d7083d70b49cbd7652ad3f192f9d83c3fd66144ebfa205d2753eebb56adf22",
+    "manifests/pd_ds004584_splits.json": "26a8f2da5f3b3100fb8f55f028ee66509677ab163df82641e0f9853ef1044df7",
+    "results/p1_pd_b0_ds004584.json": "ee912640725e2593ce47ddf635fec00536810680d9249a548628dc2d6c9d18e2",
+    "results/p2_pd_b2_ds004584.json": "b00ad112d336d28eb6c6343b41bed9394cec3a1b835d22ae0ee081537f3b6bff"
+  }
+}

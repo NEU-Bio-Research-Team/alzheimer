@@ -1,0 +1,76 @@
+dataset: ds004584
+seed: 20260101
+paths:
+  raw: data/raw/ds004584
+  canonical_source: data/01_raw/ds004504
+  cache: cache/ds004584
+  manifests: manifests
+labels:
+  HC: 0
+  PD: 1
+expected_counts:
+  HC: 49
+  PD: 100
+gate_g1:
+  decision: "Researcher-approved P0.3\u2013P0.6 resume"
+  protocol_medication_pd: true
+  protocol_eyes: open
+  publication: https://doi.org/10.1038/s41531-023-00602-0
+  metadata_sources:
+  - README
+  - dataset_description.json
+  individual_missing: unknown
+  allowed_raw_channel_counts:
+  - 63
+  - 64
+  - 66
+  eeg_inference: Canonical names only, confirmed in the EEGLAB header and channels.tsv
+  reference: Pz in EEG JSON; EEGLAB common is nonspecific
+preproc:
+  fs_target: 250
+  bandpass_hz:
+  - 0.5
+  - 45.0
+  reference: average
+  trim_edges_s: 2.0
+  ica: false
+epochs:
+  epoch_s: 4.0
+  overlap: 0.0
+  reject_ptp_uv: 150.0
+  flat_uv: 1.0
+  min_valid_epochs: 10
+  n_epochs_fixed: 10
+  justification: "Keep the prespecified 150 \xB5V high and 1 \xB5V flat thresholds.\
+    \ Exclude subjects below the floored fifth percentile of label-blind valid counts,\
+    \ with a floor of 10 epochs (40 s), and use the minimum retained count for equal\
+    \ temporal sampling."
+bands:
+  delta:
+  - 0.5
+  - 4.0
+  theta:
+  - 4.0
+  - 8.0
+  alpha:
+  - 8.0
+  - 13.0
+  beta:
+  - 13.0
+  - 30.0
+covariance:
+  estimator: lwf
+  min_eig_tol: 1.0e-10
+splits:
+  repeats: 10
+  outer_folds: 5
+  inner_folds: 3
+smoke:
+  regularization:
+  - 0.01
+  - 0.1
+  - 1.0
+  - 10.0
+  reproducibility_atol: 1.0e-12
+  permutations: 10
+  permutation_max_mean_ba: 0.55

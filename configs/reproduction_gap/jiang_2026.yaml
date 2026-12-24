@@ -1,0 +1,18 @@
+paper_id: jiang_2026
+doi: 10.3390/bios16050258
+status: protocol_audit_only
+dataset: ds004504
+first_clean_seconds: 300
+sampling_rate_hz: 256
+window_seconds: 10
+stride_seconds: 5
+reported_windows_per_subject: 58
+mathematical_complete_windows_per_subject: 59
+reported_total_epochs: 5104
+microstate_templates: 4
+template_scope: outer_training_subjects_only
+outer_evaluation: LOSO_subject
+code_url: https://github.com/winnile520-sys/AD-FTD-HC-data-and-code
+code_status_checked_2026_11_10: dead_404_not_archived
+blocked_reason: public code unavailable and residual architecture/template-clustering parameters are incomplete
+

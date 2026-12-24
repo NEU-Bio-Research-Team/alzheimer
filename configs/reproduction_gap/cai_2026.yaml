@@ -1,0 +1,20 @@
+paper_id: cai_2026
+doi: 10.1186/s12984-026-01897-9
+status: partial_reimplementation
+task: AD_vs_FTD
+dataset_version_reported: unspecified
+evaluation: subject_LOOCV
+preprocessing_source: raw
+wpli_variant: ordinary_wpli
+graph_thresholds: [0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40]
+surrogate_normalization: markov_degree_preserving_GRETNA
+blocked_parameters:
+  - ASR standard-deviation threshold
+  - number of surrogate networks and rewiring iterations
+  - exact graph threshold definition
+  - LASSO penalty and selection rule
+  - GNB variance smoothing
+  - XGBoost hyperparameters
+  - permutation entropy embedding dimension and delay
+critical_audit: candidate features were defined from group-level ANOVA patterns before the described LOOCV
+

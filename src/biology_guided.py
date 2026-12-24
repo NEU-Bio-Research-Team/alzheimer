@@ -28,8 +28,12 @@ from sklearn.metrics import (
 from sklearn.model_selection import RepeatedStratifiedKFold, StratifiedKFold
 from sklearn.preprocessing import StandardScaler
 
-from src.e2_epoch_aggregation import _usable_interval
-from src.phase6_threshold_calibration import select_threshold
+from src.phase1_shared import (
+    fit_geometry_reference,
+    select_threshold,
+    transform_epochs,
+    usable_interval,
+)
 
 
 REGION_PAIRS = tuple(combinations_with_replacement(
@@ -119,7 +123,7 @@ def _make_epochs(
     sos = signal.butter(4, (low, high), btype="bandpass", fs=sfreq, output="sos")
     filtered = signal.sosfiltfilt(sos, data, axis=-1)
     duration = raw.n_times / sfreq
-    start, stop = _usable_interval(
+    start, stop = usable_interval(
         events_path, duration, float(config["settling_seconds"])
     )
     samples_per_epoch = int(round(sfreq * float(config["epoch_duration_seconds"])))
@@ -740,26 +744,24 @@ def _spd_branch_features(
     evaluation_indices: np.ndarray,
     geometry: str,
 ) -> tuple[np.ndarray, np.ndarray]:
-    from src.e2_epoch_aggregation import _fit_geometry_reference, _transform_epochs
-
     training_covariances = [
         data.covariances[index].mean(axis=0, keepdims=True) for index in train_indices
     ]
     evaluation_covariances = [
         data.covariances[index].mean(axis=0, keepdims=True) for index in evaluation_indices
     ]
-    references, _ = _fit_geometry_reference(
+    references, _ = fit_geometry_reference(
         training_covariances, geometry, {"airm_tolerance": 1e-7}
     )
     train = np.vstack(
         [
-            _transform_epochs(covariance, geometry, references)[0]
+            transform_epochs(covariance, geometry, references)[0]
             for covariance in training_covariances
         ]
     )
     evaluation = np.vstack(
         [
-            _transform_epochs(covariance, geometry, references)[0]
+            transform_epochs(covariance, geometry, references)[0]
             for covariance in evaluation_covariances
         ]
     )

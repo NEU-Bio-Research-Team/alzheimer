@@ -1,0 +1,19 @@
+dataset: ds004504
+canonical_labels: {AD: 0, FTD: 1, HC: 2}
+feature_cache: results/phase1_p1_2_spectral_features.npz
+feature_key: relative_e0
+split_manifest: manifests/phase1_p1_1_nested_splits.csv
+seed: 42
+inner_splits: 3
+c_values: [0.1, 1.0, 10.0]
+tasks:
+  AD_vs_HC: [0, 2]
+  FTD_vs_HC: [1, 2]
+  AD_vs_FTD: [0, 1]
+  AD_vs_FTD_vs_HC: [0, 1, 2]
+protocols: [repeated_nested_subject_cv, loso_subject_cv]
+positive_class:
+  AD_vs_HC: 0
+  FTD_vs_HC: 1
+  AD_vs_FTD: 0
+
